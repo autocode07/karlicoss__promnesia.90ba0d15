@@ -131,7 +131,8 @@ class Spec(NamedTuple):
         return None
 
     @classmethod
-    def make(cls, **kwargs) -> 'Spec':
+    def make(cls, **kwargs) ->'Spec':
+        """TODO: Implement this function"""
         return cls(**kwargs)
 
 S = Spec
