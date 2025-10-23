@@ -672,11 +672,9 @@ def domains(it): # pragma: no cover
             nurl = canonify(url)
         except CanonifyException as e:
             print(f"ERROR while normalising! {nurl} {e}")
-            c['ERROR'] += 1
             continue
         else:
             udom = nurl[:nurl.find('/')]
-            c[udom] += 1
     from pprint import pprint
     pprint(c.most_common(20))
 
